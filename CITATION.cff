@@ -22,3 +22,5 @@ abstract: >-
   antenna. Includes the reporting-chain provenance gate, a conformance check of datasets against
   theoretical calculation, bench and field calibration, a what-if module (temperature, coding rate,
   payload, energy per delivered packet) and PDF reports.
+doi: 10.5281/zenodo.24829685
+repository-code: "https://github.com/edwardanoliefo/lora_mrsim"
