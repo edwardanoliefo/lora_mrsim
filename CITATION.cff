@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "lora_mrsim, a metrology-aware SX1276 LoRa receiver simulator"
+version: 1.0.0
+date-released: 2026-12-04
+license: MIT
+type: software
+authors:
+  - family-names: Anoliefo
+    given-names: Edward C.
+    orcid: "https://orcid.org/0000-0001-8975-8739"
+    affiliation: "Department of Electronic and Computer Engineering, University of Nigeria, Nsukka"
+keywords:
+  - LoRa
+  - SX1276
+  - RSSI
+  - SNR
+  - receiver metrology
+  - simulation
+abstract: >-
+  Simulates what an SX1276 LoRa receiver reports (RSSI, SNR, packet fate), not only the power at its
+  antenna. Includes the reporting-chain provenance gate, a conformance check of datasets against
+  theoretical calculation, bench and field calibration, a what-if module (temperature, coding rate,
+  payload, energy per delivered packet) and PDF reports.

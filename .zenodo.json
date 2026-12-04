@@ -1,0 +1,22 @@
+{
+  "title": "lora_mrsim, a metrology-aware SX1276 LoRa receiver simulator",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Anoliefo, Edward C.",
+      "orcid": "0000-0001-8975-8739",
+      "affiliation": "University of Nigeria, Nsukka"
+    }
+  ],
+  "keywords": [
+    "LoRa",
+    "SX1276",
+    "RSSI",
+    "SNR",
+    "receiver metrology",
+    "simulation"
+  ],
+  "description": "Simulates what an SX1276 LoRa receiver reports (RSSI, SNR, packet fate), not only the power at its antenna. Includes the reporting-chain provenance gate, a conformance check of datasets against theoretical calculation, bench and field calibration, a what-if module and PDF reports.",
+  "notes": "Bench measurements by Dragoș Sucitu (Politehnica Bucharest) informed the receiver model. Ana-Maria Drăgulinescu facilitated laboratory access. Bench records shared by Nikola Jovalekić, Ermanno Pietrosemoli and Marco Zennaro (ICTP) were used to identify the DATASHEET_164 and LIBELIUM_SX1272 reporting chains."
+}
