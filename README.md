@@ -1,6 +1,10 @@
 # lora_mrsim — mechanism-resolved SX1276 LoRa simulator
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24829685.svg)](https://doi.org/10.5281/zenodo.24829685)
+
 **Release 1.0.0** (first public release, December 2026).
+
+**Cite as:** E. C. Anoliefo, *lora_mrsim, a metrology-aware SX1276 LoRa receiver simulator*, version 1.0.0, Zenodo, 2026. doi:10.5281/zenodo.24829685
 
 Predicts what an SX1276 receiver **reports** (RSSI, SNR, packet fate), not only the power at its antenna.
 Any propagation model feeds it. Every receiver parameter carries a provenance tag.
@@ -48,7 +52,6 @@ Results go to `outputs/` next to the script. A full default run takes about 30 s
 | `lora_mrsim/calibrate.py` | Bench calibration from real data (per SF/BW profile) |
 | `lora_mrsim/profiles.py` | Load/save parameter profiles (JSON) |
 | `app_gui.py`, `run_gui.py` | Graphical interface and its launcher |
-| `docs/theoretical_model.tex` | Theory section for the paper |
 
 ## Outputs
 
