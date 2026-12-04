@@ -452,3 +452,7 @@ receiver model. Ana-Maria Drăgulinescu facilitated access to the laboratory. Ni
 bench records of the study by Jovalekić, Drndarević, Pietrosemoli, Darby and Zennaro (Sensors 18(9):2853, 2018,
 doi:10.3390/s18092853) and of his doctoral thesis; the `DATASHEET_164` and `LIBELIUM_SX1272` chains were identified
 from those records. Those records are not distributed with this package.
+## Contact
+
+Questions and bug reports: open an issue at https://github.com/edwardanoliefo/lora_mrsim/issues
+or write to Edward C. Anoliefo, edward.anoliefo@unn.edu.ng. or edward.anoliefo@gmail.com
