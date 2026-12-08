@@ -6,7 +6,10 @@ Accepted files, recognised by content, not by name:
   run metadata       JSON with "run" and "thresholds"
   per-attempt CSV    already joined: an input-power column, U and D or decoded
   AWGN readback      columns cn_inchannel_db, block, cell, utc (generator noise read back per cell)
-Other files (cell_noise.csv, radio_config.jsonl, sentinel_reference.json, ...) are listed and skipped.
+  idle noise         columns kind, block, cell, noise_mean_code (RegRssiValue sampled between packets,
+                     RF off and AWGN-only; cell_noise.csv). Returned as info["idle_noise"], with the
+                     added noise of each sample joined from the attempts (1.1.0).
+Other files (radio_config.jsonl, sentinel_reference.json, ...) are listed and skipped.
 
 Added noise N_ext (dBm, in the receiver channel) is taken, in this order of preference, from:
   1. an N_ext column already in the data;
@@ -57,6 +60,8 @@ def _kind(name, data):
         return "triggers", df
     if {"cn_inchannel_db", "block", "cell"} <= cols:
         return "awgn", df
+    if {"kind", "block", "cell", "noise_mean_code"} <= cols:
+        return "idle", df
     if "U" in cols and (cols & set(POWER_NAMES)) and (cols & {"D", "decoded"}):
         return "attempts", df
     return "other", None
@@ -83,7 +88,7 @@ def _assign_run(utc, starts):
 def load_run_files(files, noise_bw_hz=None):
     """files: list of (name, bytes). Returns (attempts DataFrame, info dict).
     noise_bw_hz: generator noise bandwidth (Hz), used only when N_ext must be inferred from cn_db."""
-    trig, pk, att_ready, metas, skipped, inventory, awgn = [], [], [], [], [], [], []
+    trig, pk, att_ready, metas, skipped, inventory, awgn, idle = [], [], [], [], [], [], [], []
     lib_lines = None
     for name, data in files:
         kind, obj = _kind(name, data)
@@ -99,6 +104,8 @@ def load_run_files(files, noise_bw_hz=None):
             metas.append(obj)
         elif kind == "awgn":
             awgn.append(obj)
+        elif kind == "idle":
+            idle.append(obj)
         else:
             skipped.append(name)
 
@@ -230,6 +237,36 @@ def load_run_files(files, noise_bw_hz=None):
                                "; this assumes the generator's noise bandwidth equals the channel bandwidth. "
                                "Give the noise bandwidth, or log the AWGN readback, to remove the assumption."))
 
+    # idle-channel noise samples (RegRssiValue between packets): join each cell's added noise and radio settings
+    idle_tab = None
+    if idle and {"block", "cell"} <= set(att.columns):
+        I = pd.concat(idle, ignore_index=True)
+        I["noise_mean_code"] = pd.to_numeric(I["noise_mean_code"], errors="coerce")
+        I = I[I["noise_mean_code"].notna()].copy()
+        key = ["block", "cell"]
+        if "utc" in I and "run" in att:
+            st2 = []
+            for r, m in runs_meta.items():
+                try:
+                    st_ = pd.Timestamp(m.get("started_utc"))
+                    st2.append((st_.tz_localize("UTC") if st_.tzinfo is None else st_, r))
+                except (TypeError, ValueError):
+                    pass
+            lab = _assign_run(I["utc"], sorted(st2))
+            if lab is not None:
+                I["run"] = lab
+                key = ["run", "block", "cell"]
+        cols_ = [c for c in ["N_ext", "sf", "bw_hz"] if c in att and (c == "N_ext" or c not in I)]
+        I = I.drop(columns=[c for c in ["N_ext"] if c in I])
+        per = att[att["cell"].astype(str) != "-1"].groupby(key)[cols_].agg(
+            lambda s: pd.to_numeric(s, errors="coerce").median()).reset_index()
+        I = I.merge(per, on=key, how="left")
+        off = I["kind"].astype(str).str.upper().str.contains("OFF")
+        I["N_ext"] = np.where(off, -np.inf, I["N_ext"])          # generator output off: no added noise
+        I["reading_dbm"] = I["noise_mean_code"] - 157.0          # HF port; the mean of the samples, not the median
+        idle_tab = I
+        msgs.append(f"{len(I)} idle-noise records read ({int(off.sum())} with RF off).")
+
     # declared thresholds and path loss from metadata; flag disagreement between runs
     thr, pl = {}, {}
     for r, m in runs_meta.items():
@@ -260,7 +297,7 @@ def load_run_files(files, noise_bw_hz=None):
             "fates": att["D"].value_counts().sort_index().to_dict() if "D" in att else {},
             "thresholds": thr, "path_loss_db": pl, "units": units, "libs": libs,
             "metadata": runs_meta, "skipped": skipped, "messages": msgs, "inventory": inventory,
-            "library_lines": lib_lines}
+            "library_lines": lib_lines, "idle_noise": idle_tab}
     return att, info
 
 
