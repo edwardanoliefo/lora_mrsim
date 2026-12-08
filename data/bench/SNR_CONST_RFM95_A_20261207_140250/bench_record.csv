@@ -1,0 +1,13 @@
+item,value,unit_or_note
+record_status,exploratory,Write completed only after the checks below are done
+receiver_identity,RFM95_A,Must equal UNIT in BENCH_RUN.py (for example RFM95_A)
+operator,Dragos Sucitu,
+utc_date,,
+path_loss_db,20.3,Measured today at 868 MHz from generator output to the receiver SMA plane
+path_loss_u_db,unknown,Standard uncertainty of the path loss in dB (state method in notes)
+power_instrument,unknown,Model and calibration status of the power sensor or analyzer used
+reference_plane,,Where the path loss was referred to
+fsw_connection_point,,Where the FSW was connected for P0_GEN
+arduino_core_version,,ESP32 Arduino core used to build the firmware
+library_versions,,For E6: arduino-LoRa / RadioLib / RadioHead versions installed
+notes,,Cable or attenuator changes and measurement limitations
