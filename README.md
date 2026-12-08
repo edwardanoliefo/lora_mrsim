@@ -2,9 +2,9 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24829685.svg)](https://doi.org/10.5281/zenodo.24829685)
 
-**Release 1.0.0** (first public release, December 2026).
+**Release 1.1.0** (7 December 2026). First public release 1.0.0, 4 December 2026. Changes in 1.1.0: see Development history.
 
-**Cite as:** E. C. Anoliefo, *lora_mrsim, a metrology-aware SX1276 LoRa receiver simulator*, version 1.0.0, Zenodo, 2026. doi:10.5281/zenodo.24829685
+**Cite as:** E. C. Anoliefo, *lora_mrsim, a metrology-aware SX1276 LoRa receiver simulator*, version 1.1.0, Zenodo, 2026. doi:10.5281/zenodo.24829685
 
 Predicts what an SX1276 receiver **reports** (RSSI, SNR, packet fate), not only the power at its antenna.
 Any propagation model feeds it. Every receiver parameter carries a provenance tag.
@@ -12,8 +12,11 @@ Any propagation model feeds it. Every receiver parameter carries a provenance ta
 **Install:** Python 3.9 or later, then `pip install -r requirements.txt`. **Tests:** `python -m pytest tests`.
 **Licence:** MIT (see `LICENSE`). **Cite:** see `CITATION.cff`; each release has a Zenodo DOI.
 
-Bench calibration profiles and measured data are not distributed with the code. The `examples` folder holds
-simulated templates only.
+From 1.1.0 one measured run and its profile are distributed: Bucharest run SNR_CONST
+(`data/bench/SNR_CONST_RFM95_A_20261207_140250`, conducted, RFM95_A) and
+`profiles/RFM95_A_SNR_CONST_Dec2026.json`. They are used by three of the self-checks and by
+`tests/heldout_snr_const.py`. The run was measured by Dragoș Sucitu and is distributed under CC BY 4.0; see `data/bench/README.md` for credit and citation. Other bench data are not distributed. The `examples` folder holds simulated
+templates only.
 
 ## Run
 
@@ -215,6 +218,35 @@ The seaside data were not used to widen tolerances: their propagation departs fr
 two-ray theory by more than any mechanism in the model explains.
 
 ## Development history
+
+### Release 1.1.0: packet-time and idle noise floors (7 December 2026)
+
+Bucharest run SNR_CONST held the generator C/N fixed (0 and -5 dB) and stepped signal and noise together
+(in-channel noise -95 to -118 dBm, SF7 to SF12, 6,000 triggers). It showed two noise floors on one unit and one
+session. Packet RSSI, packet SNR and decoding all saw a packet-time floor of -109.9 to -110.8 dBm. The idle
+register (RegRssiValue between packets) saw -116.4 dBm, the 1.0.0 default. The 1.0.0 model had one floor and so
+missed the run by 2.0 dB RMS in reported SNR and 2.0 dB in raw RSSI.
+
+- **Idle floor separate from the packet-time floor** (`receiver.py`, `idle_mean`). A profile may hold
+  `idle_floor` and `idle_offset`; the idle register then uses them. Without them the 1.0.0 behaviour is kept.
+- **Idle-noise samples read and fitted** (`runio.py`, `calibrate.py`). `cell_noise.csv` is no longer skipped:
+  its RF-off and AWGN-only samples (per-cell mean, not median) fit the idle floor and offset.
+  The calibration report gives the packet-time floor minus the idle floor per SF.
+- **Reception trained from added-noise runs** (`calibrate.py`). Where the noise-free levels do not reach the
+  sensitivity slope, the threshold is fitted on effective SNR over every attempt, losses and CRC failures
+  included. With one level on the slope, the width is held at its default. With none, the default threshold
+  is lowered only if it contradicts levels that decoded, and the report says so.
+- **SNR map beyond the fitted range** (`calibrate.py`). 1.0.0 held the last fitted value; a run that stopped
+  short of the SNR plateau then predicted a flat SNR above it (error -12.4 dB at SF10, -90.3 dBm on run E3).
+  The map now continues with the default shape, joined at the last fitted bin.
+- **Profile** `profiles/RFM95_A_SNR_CONST_Dec2026.json` (all blocks) and the run folder in `data/bench`.
+- **Held-out test** `tests/heldout_snr_const.py`: fit blocks 1-3, simulate blocks 4-5 (60 cells).
+  Reported SNR RMSE 0.19 dB (max 0.44), raw RSSI RMSE 0.14 dB (max 0.40), delivery MAE 0.010 (max 0.13),
+  against 2.04 dB, 1.96 dB and 0.033 (max 0.75) for the 1.0.0 defaults.
+- **Three self-checks added** (13 in all): reported SNR at SF7, -118 dBm noise, C/N 0 dB (-7.87 dB);
+  slope of RSSI + min(SNR, 0) at SF9, C/N -5 dB (1.007); idle register with RF off (-121.1 dBm).
+- **Default parameters unchanged.** The packet-time floor moved between sessions (October -116 dBm;
+  November and December -110 to -111 dBm) while the idle floor did not. Calibrate per session.
 
 Public release 1.0.0 corresponds to internal development version 1.4.2. The internal versions below
 were not released.

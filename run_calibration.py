@@ -44,7 +44,8 @@ if crep.verdict == "ABOVE_FLOOR":
     print(f"ABOVE_FLOOR: calibrating on {len(att)} attempts at the kept levels only.")
 cols = [c for c in ["P_in", "D", "U", "V", "N_ext", "sf", "bw_hz"] if c in att]
 prof, rep = calibrate_bench(att[cols], use_D=True, name=PROFILE_NAME, source="runs " + ", ".join(info["runs"]),
-                            known_thresholds=info["thresholds"] if USE_DECLARED_THRESHOLDS else None)
+                            known_thresholds=info["thresholds"] if USE_DECLARED_THRESHOLDS else None,
+                            idle_noise=info.get("idle_noise"))
 if info["units"]:
     prof["unit"] = ", ".join(info["units"])
 if info["path_loss_db"]:

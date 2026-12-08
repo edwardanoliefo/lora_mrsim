@@ -48,7 +48,10 @@ SX1276 = {
     "RSSI_PKT_SD": P(0.45, "dB", "MEAS", "v15 Sec. V-B, Table II note", "packet scatter before quantization"),
 
     # ---- receiver noise -------------------------------------------------------
-    "NOISE_FLOOR_125K": P(-116.0, "dBm", "MEAS", "v15 Sec. V-C", "in-channel receiver floor at 125 kHz"),
+    "NOISE_FLOOR_125K": P(-116.0, "dBm", "MEAS", "v15 Sec. V-C",
+                          "packet-time receiver floor at 125 kHz, Oct 2026 sweeps. In runs E1 (Nov) and SNR_CONST "
+                          "(Dec) the packet-time floor was -110 to -111 dBm while the idle floor stayed at -116.4 dBm; "
+                          "calibrate per session (profiles/RFM95_A_SNR_CONST_Dec2026.json)"),
     "NOISE_SHIFT_SF7": P(0.0, "dB", "MEAS", "v15 Sec. V-C", "SF7 agrees with Eq. (4)"),
     "NOISE_SHIFT_SF12": P(-1.89, "dB", "MEAS", "v15 Sec. V-C", "registers respond as if noise 1.89 dB lower at SF12"),
     "IDLE_RSSI_OFFSET": P(-2.0, "dB", "MEAS", "v15 Sec. IV-B", "RegRssiValue read -118 dBm vs -116 dBm floor"),
@@ -100,7 +103,8 @@ SX1276 = {
                         "G1..G6 by total input power; G is reported only, R is gain-compensated"),
 
     # ---- trained per-configuration calibration (filled by calibrate.py) ------------
-    "CAL_POINTS": P({}, "-", "FIT_user", "profile", "keys 'SF7_BW125000'; may hold c, k, gamma_th, w, snr_map_x/y, noise_floor"),
+    "CAL_POINTS": P({}, "-", "FIT_user", "profile", "keys 'SF7_BW125000'; may hold c, k, gamma_th, w, snr_map_x/y, "
+                    "noise_floor (packet-time), idle_floor and idle_offset (idle register, 1.1.0)"),
 
     # ---- coding rate: Hamming correction gain on the payload CRC stage -------------
     # CR 4/5, 4/6 detect only (t = 0); 4/7, 4/8 correct one bit per codeword (t = 1), and the

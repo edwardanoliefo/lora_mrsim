@@ -1,9 +1,11 @@
 """
-Consistency checks against measured anchors (v15 bench, v17 Stage B).
+Consistency checks against measured anchors (v15 bench, v17 Stage B, run SNR_CONST from 1.1.0).
 
 These reproduce the data the parameters were taken from. They show the code
 implements the parameters correctly. They are not independent validation.
 """
+
+from pathlib import Path
 
 import numpy as np
 import pandas as pd
@@ -68,4 +70,26 @@ def run_checks(rng=None, n=4000):
     a = rx.rssi_mean(np.array([-80.0]), rx.noise_floor(7, 125e3))[0]
     b = rx.rssi_mean(np.array([-60.0]), rx.noise_floor(7, 125e3))[0]
     add("strong-signal raw RSSI slope (dB/dB)", (b - a) / 20, 0.923, 0.01, "v15 Sec. V-A")
+
+    # ---- 1.1.0: anchors from run SNR_CONST, with its bundled profile ----------------------------------
+    prof_path = Path(__file__).resolve().parents[1] / "profiles" / SNR_CONST_PROFILE
+    if prof_path.exists():
+        from .profiles import load, build_table
+        rxp = SX1276Receiver(table=build_table(load(prof_path)))
+        o = rxp.process(np.full(n, -118.0), np.full(n, -118.0), sf=7, rng=rng)
+        add("reported SNR, SF7, noise -118 dBm, C/N 0 dB (dB)", np.nanmean(o["V"][o["D"] == 3]) / 4, -7.87, 0.3,
+            "run SNR_CONST")
+        lv = np.array([-100.0, -110.0, -115.0, -119.0, -123.0])
+        y = []
+        for l in lv:
+            o = rxp.process(np.full(n // 4, l), np.full(n // 4, l + 5.0), sf=9, rng=rng)
+            k_ = o["D"] == 3
+            y.append(np.nanmean(o["U"][k_] + rxp.v("C_PORT_HF") + np.minimum(o["V"][k_] / 4, 0)))
+        add("slope of RSSI + min(SNR, 0), SF9, C/N -5 dB (dB/dB)", np.polyfit(lv, y, 1)[0], 1.007, 0.05,
+            "run SNR_CONST")
+        o = rxp.process(np.full(n // 4, -200.0), None, sf=7, rng=rng)
+        add("idle register, RF off (dBm)", np.mean(o["idle_rssi"]), -121.1, 0.5, "run SNR_CONST, cell_noise.csv")
     return pd.DataFrame(rows)
+
+
+SNR_CONST_PROFILE = "RFM95_A_SNR_CONST_Dec2026.json"

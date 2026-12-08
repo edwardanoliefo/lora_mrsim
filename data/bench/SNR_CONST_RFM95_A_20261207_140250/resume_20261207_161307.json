@@ -1,0 +1,2736 @@
+{
+ "run": "SNR_CONST",
+ "unit": "RFM95_A",
+ "lib": "RAW",
+ "started_utc": "2026-12-07T14:13:07.630+00:00",
+ "idn": "Rohde&Schwarz,SMBV100B,1423.1003K02/105134,5.30.305.57",
+ "receiver_boot": "READBACK fw=CONFIG_RX_RAW_5.0 mac=585773088304 sf=9 bw=125000 cr=4/5 ldro=0 freq=868000000 frf=14221312 ver=0x12 op=0x85 1D=0x72 1E=0x94 26=0x04 39=0x12 36=0x03",
+ "mac": "585773088304",
+ "path_loss_db": 20.3,
+ "path_loss_kind": "measured conducted path loss",
+ "blocks": 5,
+ "frames": 20,
+ "cells": [
+  {
+   "sf": 7,
+   "bw": 125000,
+   "payload": 16,
+   "rx_input_dbm": -95.0,
+   "cn_db": 0,
+   "cr": 5,
+   "ldro": 0,
+   "freq_hz": 868000000,
+   "tag": "SNRC"
+  },
+  {
+   "sf": 7,
+   "bw": 125000,
+   "payload": 16,
+   "rx_input_dbm": -105.0,
+   "cn_db": 0,
+   "cr": 5,
+   "ldro": 0,
+   "freq_hz": 868000000,
+   "tag": "SNRC"
+  },
+  {
+   "sf": 7,
+   "bw": 125000,
+   "payload": 16,
+   "rx_input_dbm": -110.0,
+   "cn_db": 0,
+   "cr": 5,
+   "ldro": 0,
+   "freq_hz": 868000000,
+   "tag": "SNRC"
+  },
+  {
+   "sf": 7,
+   "bw": 125000,
+   "payload": 16,
+   "rx_input_dbm": -114.0,
+   "cn_db": 0,
+   "cr": 5,
+   "ldro": 0,
+   "freq_hz": 868000000,
+   "tag": "SNRC"
+  },
+  {
+   "sf": 7,
+   "bw": 125000,
+   "payload": 16,
+   "rx_input_dbm": -118.0,
+   "cn_db": 0,
+   "cr": 5,
+   "ldro": 0,
+   "freq_hz": 868000000,
+   "tag": "SNRC"
+  },
+  {
+   "sf": 7,
+   "bw": 125000,
+   "payload": 16,
+   "rx_input_dbm": -100.0,
+   "cn_db": -5,
+   "cr": 5,
+   "ldro": 0,
+   "freq_hz": 868000000,
+   "tag": "SNRC"
+  },
+  {
+   "sf": 7,
+   "bw": 125000,
+   "payload": 16,
+   "rx_input_dbm": -110.0,
+   "cn_db": -5,
+   "cr": 5,
+   "ldro": 0,
+   "freq_hz": 868000000,
+   "tag": "SNRC"
+  },
+  {
+   "sf": 7,
+   "bw": 125000,
+   "payload": 16,
+   "rx_input_dbm": -115.0,
+   "cn_db": -5,
+   "cr": 5,
+   "ldro": 0,
+   "freq_hz": 868000000,
+   "tag": "SNRC"
+  },
+  {
+   "sf": 7,
+   "bw": 125000,
+   "payload": 16,
+   "rx_input_dbm": -119.0,
+   "cn_db": -5,
+   "cr": 5,
+   "ldro": 0,
+   "freq_hz": 868000000,
+   "tag": "SNRC"
+  },
+  {
+   "sf": 7,
+   "bw": 125000,
+   "payload": 16,
+   "rx_input_dbm": -123.0,
+   "cn_db": -5,
+   "cr": 5,
+   "ldro": 0,
+   "freq_hz": 868000000,
+   "tag": "SNRC"
+  },
+  {
+   "sf": 8,
+   "bw": 125000,
+   "payload": 16,
+   "rx_input_dbm": -95.0,
+   "cn_db": 0,
+   "cr": 5,
+   "ldro": 0,
+   "freq_hz": 868000000,
+   "tag": "SNRC"
+  },
+  {
+   "sf": 8,
+   "bw": 125000,
+   "payload": 16,
+   "rx_input_dbm": -105.0,
+   "cn_db": 0,
+   "cr": 5,
+   "ldro": 0,
+   "freq_hz": 868000000,
+   "tag": "SNRC"
+  },
+  {
+   "sf": 8,
+   "bw": 125000,
+   "payload": 16,
+   "rx_input_dbm": -110.0,
+   "cn_db": 0,
+   "cr": 5,
+   "ldro": 0,
+   "freq_hz": 868000000,
+   "tag": "SNRC"
+  },
+  {
+   "sf": 8,
+   "bw": 125000,
+   "payload": 16,
+   "rx_input_dbm": -114.0,
+   "cn_db": 0,
+   "cr": 5,
+   "ldro": 0,
+   "freq_hz": 868000000,
+   "tag": "SNRC"
+  },
+  {
+   "sf": 8,
+   "bw": 125000,
+   "payload": 16,
+   "rx_input_dbm": -118.0,
+   "cn_db": 0,
+   "cr": 5,
+   "ldro": 0,
+   "freq_hz": 868000000,
+   "tag": "SNRC"
+  },
+  {
+   "sf": 8,
+   "bw": 125000,
+   "payload": 16,
+   "rx_input_dbm": -100.0,
+   "cn_db": -5,
+   "cr": 5,
+   "ldro": 0,
+   "freq_hz": 868000000,
+   "tag": "SNRC"
+  },
+  {
+   "sf": 8,
+   "bw": 125000,
+   "payload": 16,
+   "rx_input_dbm": -110.0,
+   "cn_db": -5,
+   "cr": 5,
+   "ldro": 0,
+   "freq_hz": 868000000,
+   "tag": "SNRC"
+  },
+  {
+   "sf": 8,
+   "bw": 125000,
+   "payload": 16,
+   "rx_input_dbm": -115.0,
+   "cn_db": -5,
+   "cr": 5,
+   "ldro": 0,
+   "freq_hz": 868000000,
+   "tag": "SNRC"
+  },
+  {
+   "sf": 8,
+   "bw": 125000,
+   "payload": 16,
+   "rx_input_dbm": -119.0,
+   "cn_db": -5,
+   "cr": 5,
+   "ldro": 0,
+   "freq_hz": 868000000,
+   "tag": "SNRC"
+  },
+  {
+   "sf": 8,
+   "bw": 125000,
+   "payload": 16,
+   "rx_input_dbm": -123.0,
+   "cn_db": -5,
+   "cr": 5,
+   "ldro": 0,
+   "freq_hz": 868000000,
+   "tag": "SNRC"
+  },
+  {
+   "sf": 9,
+   "bw": 125000,
+   "payload": 16,
+   "rx_input_dbm": -95.0,
+   "cn_db": 0,
+   "cr": 5,
+   "ldro": 0,
+   "freq_hz": 868000000,
+   "tag": "SNRC"
+  },
+  {
+   "sf": 9,
+   "bw": 125000,
+   "payload": 16,
+   "rx_input_dbm": -105.0,
+   "cn_db": 0,
+   "cr": 5,
+   "ldro": 0,
+   "freq_hz": 868000000,
+   "tag": "SNRC"
+  },
+  {
+   "sf": 9,
+   "bw": 125000,
+   "payload": 16,
+   "rx_input_dbm": -110.0,
+   "cn_db": 0,
+   "cr": 5,
+   "ldro": 0,
+   "freq_hz": 868000000,
+   "tag": "SNRC"
+  },
+  {
+   "sf": 9,
+   "bw": 125000,
+   "payload": 16,
+   "rx_input_dbm": -114.0,
+   "cn_db": 0,
+   "cr": 5,
+   "ldro": 0,
+   "freq_hz": 868000000,
+   "tag": "SNRC"
+  },
+  {
+   "sf": 9,
+   "bw": 125000,
+   "payload": 16,
+   "rx_input_dbm": -118.0,
+   "cn_db": 0,
+   "cr": 5,
+   "ldro": 0,
+   "freq_hz": 868000000,
+   "tag": "SNRC"
+  },
+  {
+   "sf": 9,
+   "bw": 125000,
+   "payload": 16,
+   "rx_input_dbm": -100.0,
+   "cn_db": -5,
+   "cr": 5,
+   "ldro": 0,
+   "freq_hz": 868000000,
+   "tag": "SNRC"
+  },
+  {
+   "sf": 9,
+   "bw": 125000,
+   "payload": 16,
+   "rx_input_dbm": -110.0,
+   "cn_db": -5,
+   "cr": 5,
+   "ldro": 0,
+   "freq_hz": 868000000,
+   "tag": "SNRC"
+  },
+  {
+   "sf": 9,
+   "bw": 125000,
+   "payload": 16,
+   "rx_input_dbm": -115.0,
+   "cn_db": -5,
+   "cr": 5,
+   "ldro": 0,
+   "freq_hz": 868000000,
+   "tag": "SNRC"
+  },
+  {
+   "sf": 9,
+   "bw": 125000,
+   "payload": 16,
+   "rx_input_dbm": -119.0,
+   "cn_db": -5,
+   "cr": 5,
+   "ldro": 0,
+   "freq_hz": 868000000,
+   "tag": "SNRC"
+  },
+  {
+   "sf": 9,
+   "bw": 125000,
+   "payload": 16,
+   "rx_input_dbm": -123.0,
+   "cn_db": -5,
+   "cr": 5,
+   "ldro": 0,
+   "freq_hz": 868000000,
+   "tag": "SNRC"
+  },
+  {
+   "sf": 10,
+   "bw": 125000,
+   "payload": 16,
+   "rx_input_dbm": -95.0,
+   "cn_db": 0,
+   "cr": 5,
+   "ldro": 0,
+   "freq_hz": 868000000,
+   "tag": "SNRC"
+  },
+  {
+   "sf": 10,
+   "bw": 125000,
+   "payload": 16,
+   "rx_input_dbm": -105.0,
+   "cn_db": 0,
+   "cr": 5,
+   "ldro": 0,
+   "freq_hz": 868000000,
+   "tag": "SNRC"
+  },
+  {
+   "sf": 10,
+   "bw": 125000,
+   "payload": 16,
+   "rx_input_dbm": -110.0,
+   "cn_db": 0,
+   "cr": 5,
+   "ldro": 0,
+   "freq_hz": 868000000,
+   "tag": "SNRC"
+  },
+  {
+   "sf": 10,
+   "bw": 125000,
+   "payload": 16,
+   "rx_input_dbm": -114.0,
+   "cn_db": 0,
+   "cr": 5,
+   "ldro": 0,
+   "freq_hz": 868000000,
+   "tag": "SNRC"
+  },
+  {
+   "sf": 10,
+   "bw": 125000,
+   "payload": 16,
+   "rx_input_dbm": -118.0,
+   "cn_db": 0,
+   "cr": 5,
+   "ldro": 0,
+   "freq_hz": 868000000,
+   "tag": "SNRC"
+  },
+  {
+   "sf": 10,
+   "bw": 125000,
+   "payload": 16,
+   "rx_input_dbm": -100.0,
+   "cn_db": -5,
+   "cr": 5,
+   "ldro": 0,
+   "freq_hz": 868000000,
+   "tag": "SNRC"
+  },
+  {
+   "sf": 10,
+   "bw": 125000,
+   "payload": 16,
+   "rx_input_dbm": -110.0,
+   "cn_db": -5,
+   "cr": 5,
+   "ldro": 0,
+   "freq_hz": 868000000,
+   "tag": "SNRC"
+  },
+  {
+   "sf": 10,
+   "bw": 125000,
+   "payload": 16,
+   "rx_input_dbm": -115.0,
+   "cn_db": -5,
+   "cr": 5,
+   "ldro": 0,
+   "freq_hz": 868000000,
+   "tag": "SNRC"
+  },
+  {
+   "sf": 10,
+   "bw": 125000,
+   "payload": 16,
+   "rx_input_dbm": -119.0,
+   "cn_db": -5,
+   "cr": 5,
+   "ldro": 0,
+   "freq_hz": 868000000,
+   "tag": "SNRC"
+  },
+  {
+   "sf": 10,
+   "bw": 125000,
+   "payload": 16,
+   "rx_input_dbm": -123.0,
+   "cn_db": -5,
+   "cr": 5,
+   "ldro": 0,
+   "freq_hz": 868000000,
+   "tag": "SNRC"
+  },
+  {
+   "sf": 11,
+   "bw": 125000,
+   "payload": 16,
+   "rx_input_dbm": -95.0,
+   "cn_db": 0,
+   "cr": 5,
+   "ldro": 1,
+   "freq_hz": 868000000,
+   "tag": "SNRC"
+  },
+  {
+   "sf": 11,
+   "bw": 125000,
+   "payload": 16,
+   "rx_input_dbm": -105.0,
+   "cn_db": 0,
+   "cr": 5,
+   "ldro": 1,
+   "freq_hz": 868000000,
+   "tag": "SNRC"
+  },
+  {
+   "sf": 11,
+   "bw": 125000,
+   "payload": 16,
+   "rx_input_dbm": -110.0,
+   "cn_db": 0,
+   "cr": 5,
+   "ldro": 1,
+   "freq_hz": 868000000,
+   "tag": "SNRC"
+  },
+  {
+   "sf": 11,
+   "bw": 125000,
+   "payload": 16,
+   "rx_input_dbm": -114.0,
+   "cn_db": 0,
+   "cr": 5,
+   "ldro": 1,
+   "freq_hz": 868000000,
+   "tag": "SNRC"
+  },
+  {
+   "sf": 11,
+   "bw": 125000,
+   "payload": 16,
+   "rx_input_dbm": -118.0,
+   "cn_db": 0,
+   "cr": 5,
+   "ldro": 1,
+   "freq_hz": 868000000,
+   "tag": "SNRC"
+  },
+  {
+   "sf": 11,
+   "bw": 125000,
+   "payload": 16,
+   "rx_input_dbm": -100.0,
+   "cn_db": -5,
+   "cr": 5,
+   "ldro": 1,
+   "freq_hz": 868000000,
+   "tag": "SNRC"
+  },
+  {
+   "sf": 11,
+   "bw": 125000,
+   "payload": 16,
+   "rx_input_dbm": -110.0,
+   "cn_db": -5,
+   "cr": 5,
+   "ldro": 1,
+   "freq_hz": 868000000,
+   "tag": "SNRC"
+  },
+  {
+   "sf": 11,
+   "bw": 125000,
+   "payload": 16,
+   "rx_input_dbm": -115.0,
+   "cn_db": -5,
+   "cr": 5,
+   "ldro": 1,
+   "freq_hz": 868000000,
+   "tag": "SNRC"
+  },
+  {
+   "sf": 11,
+   "bw": 125000,
+   "payload": 16,
+   "rx_input_dbm": -119.0,
+   "cn_db": -5,
+   "cr": 5,
+   "ldro": 1,
+   "freq_hz": 868000000,
+   "tag": "SNRC"
+  },
+  {
+   "sf": 11,
+   "bw": 125000,
+   "payload": 16,
+   "rx_input_dbm": -123.0,
+   "cn_db": -5,
+   "cr": 5,
+   "ldro": 1,
+   "freq_hz": 868000000,
+   "tag": "SNRC"
+  },
+  {
+   "sf": 12,
+   "bw": 125000,
+   "payload": 16,
+   "rx_input_dbm": -95.0,
+   "cn_db": 0,
+   "cr": 5,
+   "ldro": 1,
+   "freq_hz": 868000000,
+   "tag": "SNRC"
+  },
+  {
+   "sf": 12,
+   "bw": 125000,
+   "payload": 16,
+   "rx_input_dbm": -105.0,
+   "cn_db": 0,
+   "cr": 5,
+   "ldro": 1,
+   "freq_hz": 868000000,
+   "tag": "SNRC"
+  },
+  {
+   "sf": 12,
+   "bw": 125000,
+   "payload": 16,
+   "rx_input_dbm": -110.0,
+   "cn_db": 0,
+   "cr": 5,
+   "ldro": 1,
+   "freq_hz": 868000000,
+   "tag": "SNRC"
+  },
+  {
+   "sf": 12,
+   "bw": 125000,
+   "payload": 16,
+   "rx_input_dbm": -114.0,
+   "cn_db": 0,
+   "cr": 5,
+   "ldro": 1,
+   "freq_hz": 868000000,
+   "tag": "SNRC"
+  },
+  {
+   "sf": 12,
+   "bw": 125000,
+   "payload": 16,
+   "rx_input_dbm": -118.0,
+   "cn_db": 0,
+   "cr": 5,
+   "ldro": 1,
+   "freq_hz": 868000000,
+   "tag": "SNRC"
+  },
+  {
+   "sf": 12,
+   "bw": 125000,
+   "payload": 16,
+   "rx_input_dbm": -100.0,
+   "cn_db": -5,
+   "cr": 5,
+   "ldro": 1,
+   "freq_hz": 868000000,
+   "tag": "SNRC"
+  },
+  {
+   "sf": 12,
+   "bw": 125000,
+   "payload": 16,
+   "rx_input_dbm": -110.0,
+   "cn_db": -5,
+   "cr": 5,
+   "ldro": 1,
+   "freq_hz": 868000000,
+   "tag": "SNRC"
+  },
+  {
+   "sf": 12,
+   "bw": 125000,
+   "payload": 16,
+   "rx_input_dbm": -115.0,
+   "cn_db": -5,
+   "cr": 5,
+   "ldro": 1,
+   "freq_hz": 868000000,
+   "tag": "SNRC"
+  },
+  {
+   "sf": 12,
+   "bw": 125000,
+   "payload": 16,
+   "rx_input_dbm": -119.0,
+   "cn_db": -5,
+   "cr": 5,
+   "ldro": 1,
+   "freq_hz": 868000000,
+   "tag": "SNRC"
+  },
+  {
+   "sf": 12,
+   "bw": 125000,
+   "payload": 16,
+   "rx_input_dbm": -123.0,
+   "cn_db": -5,
+   "cr": 5,
+   "ldro": 1,
+   "freq_hz": 868000000,
+   "tag": "SNRC"
+  }
+ ],
+ "schedule": [
+  [
+   1,
+   1,
+   5
+  ],
+  [
+   1,
+   2,
+   1
+  ],
+  [
+   1,
+   3,
+   6
+  ],
+  [
+   1,
+   4,
+   9
+  ],
+  [
+   1,
+   5,
+   2
+  ],
+  [
+   1,
+   6,
+   0
+  ],
+  [
+   1,
+   7,
+   4
+  ],
+  [
+   1,
+   8,
+   7
+  ],
+  [
+   1,
+   9,
+   3
+  ],
+  [
+   1,
+   10,
+   8
+  ],
+  [
+   1,
+   11,
+   16
+  ],
+  [
+   1,
+   12,
+   10
+  ],
+  [
+   1,
+   13,
+   15
+  ],
+  [
+   1,
+   14,
+   19
+  ],
+  [
+   1,
+   15,
+   18
+  ],
+  [
+   1,
+   16,
+   17
+  ],
+  [
+   1,
+   17,
+   11
+  ],
+  [
+   1,
+   18,
+   14
+  ],
+  [
+   1,
+   19,
+   12
+  ],
+  [
+   1,
+   20,
+   13
+  ],
+  [
+   1,
+   21,
+   44
+  ],
+  [
+   1,
+   22,
+   40
+  ],
+  [
+   1,
+   23,
+   41
+  ],
+  [
+   1,
+   24,
+   48
+  ],
+  [
+   1,
+   25,
+   42
+  ],
+  [
+   1,
+   26,
+   45
+  ],
+  [
+   1,
+   27,
+   49
+  ],
+  [
+   1,
+   28,
+   43
+  ],
+  [
+   1,
+   29,
+   46
+  ],
+  [
+   1,
+   30,
+   47
+  ],
+  [
+   1,
+   31,
+   26
+  ],
+  [
+   1,
+   32,
+   23
+  ],
+  [
+   1,
+   33,
+   22
+  ],
+  [
+   1,
+   34,
+   21
+  ],
+  [
+   1,
+   35,
+   29
+  ],
+  [
+   1,
+   36,
+   25
+  ],
+  [
+   1,
+   37,
+   28
+  ],
+  [
+   1,
+   38,
+   27
+  ],
+  [
+   1,
+   39,
+   20
+  ],
+  [
+   1,
+   40,
+   24
+  ],
+  [
+   1,
+   41,
+   34
+  ],
+  [
+   1,
+   42,
+   38
+  ],
+  [
+   1,
+   43,
+   33
+  ],
+  [
+   1,
+   44,
+   32
+  ],
+  [
+   1,
+   45,
+   35
+  ],
+  [
+   1,
+   46,
+   36
+  ],
+  [
+   1,
+   47,
+   30
+  ],
+  [
+   1,
+   48,
+   37
+  ],
+  [
+   1,
+   49,
+   39
+  ],
+  [
+   1,
+   50,
+   31
+  ],
+  [
+   1,
+   51,
+   52
+  ],
+  [
+   1,
+   52,
+   57
+  ],
+  [
+   1,
+   53,
+   55
+  ],
+  [
+   1,
+   54,
+   50
+  ],
+  [
+   1,
+   55,
+   51
+  ],
+  [
+   1,
+   56,
+   53
+  ],
+  [
+   1,
+   57,
+   59
+  ],
+  [
+   1,
+   58,
+   56
+  ],
+  [
+   1,
+   59,
+   54
+  ],
+  [
+   1,
+   60,
+   58
+  ],
+  [
+   2,
+   1,
+   0
+  ],
+  [
+   2,
+   2,
+   7
+  ],
+  [
+   2,
+   3,
+   9
+  ],
+  [
+   2,
+   4,
+   3
+  ],
+  [
+   2,
+   5,
+   6
+  ],
+  [
+   2,
+   6,
+   2
+  ],
+  [
+   2,
+   7,
+   4
+  ],
+  [
+   2,
+   8,
+   5
+  ],
+  [
+   2,
+   9,
+   8
+  ],
+  [
+   2,
+   10,
+   1
+  ],
+  [
+   2,
+   11,
+   33
+  ],
+  [
+   2,
+   12,
+   38
+  ],
+  [
+   2,
+   13,
+   31
+  ],
+  [
+   2,
+   14,
+   34
+  ],
+  [
+   2,
+   15,
+   39
+  ],
+  [
+   2,
+   16,
+   30
+  ],
+  [
+   2,
+   17,
+   36
+  ],
+  [
+   2,
+   18,
+   35
+  ],
+  [
+   2,
+   19,
+   32
+  ],
+  [
+   2,
+   20,
+   37
+  ],
+  [
+   2,
+   21,
+   41
+  ],
+  [
+   2,
+   22,
+   42
+  ],
+  [
+   2,
+   23,
+   48
+  ],
+  [
+   2,
+   24,
+   40
+  ],
+  [
+   2,
+   25,
+   46
+  ],
+  [
+   2,
+   26,
+   45
+  ],
+  [
+   2,
+   27,
+   49
+  ],
+  [
+   2,
+   28,
+   43
+  ],
+  [
+   2,
+   29,
+   47
+  ],
+  [
+   2,
+   30,
+   44
+  ],
+  [
+   2,
+   31,
+   26
+  ],
+  [
+   2,
+   32,
+   22
+  ],
+  [
+   2,
+   33,
+   25
+  ],
+  [
+   2,
+   34,
+   21
+  ],
+  [
+   2,
+   35,
+   23
+  ],
+  [
+   2,
+   36,
+   27
+  ],
+  [
+   2,
+   37,
+   29
+  ],
+  [
+   2,
+   38,
+   20
+  ],
+  [
+   2,
+   39,
+   28
+  ],
+  [
+   2,
+   40,
+   24
+  ],
+  [
+   2,
+   41,
+   55
+  ],
+  [
+   2,
+   42,
+   51
+  ],
+  [
+   2,
+   43,
+   50
+  ],
+  [
+   2,
+   44,
+   53
+  ],
+  [
+   2,
+   45,
+   57
+  ],
+  [
+   2,
+   46,
+   54
+  ],
+  [
+   2,
+   47,
+   59
+  ],
+  [
+   2,
+   48,
+   58
+  ],
+  [
+   2,
+   49,
+   52
+  ],
+  [
+   2,
+   50,
+   56
+  ],
+  [
+   2,
+   51,
+   19
+  ],
+  [
+   2,
+   52,
+   15
+  ],
+  [
+   2,
+   53,
+   18
+  ],
+  [
+   2,
+   54,
+   11
+  ],
+  [
+   2,
+   55,
+   16
+  ],
+  [
+   2,
+   56,
+   17
+  ],
+  [
+   2,
+   57,
+   12
+  ],
+  [
+   2,
+   58,
+   13
+  ],
+  [
+   2,
+   59,
+   10
+  ],
+  [
+   2,
+   60,
+   14
+  ],
+  [
+   3,
+   1,
+   4
+  ],
+  [
+   3,
+   2,
+   0
+  ],
+  [
+   3,
+   3,
+   8
+  ],
+  [
+   3,
+   4,
+   5
+  ],
+  [
+   3,
+   5,
+   9
+  ],
+  [
+   3,
+   6,
+   3
+  ],
+  [
+   3,
+   7,
+   7
+  ],
+  [
+   3,
+   8,
+   1
+  ],
+  [
+   3,
+   9,
+   6
+  ],
+  [
+   3,
+   10,
+   2
+  ],
+  [
+   3,
+   11,
+   51
+  ],
+  [
+   3,
+   12,
+   50
+  ],
+  [
+   3,
+   13,
+   59
+  ],
+  [
+   3,
+   14,
+   53
+  ],
+  [
+   3,
+   15,
+   55
+  ],
+  [
+   3,
+   16,
+   54
+  ],
+  [
+   3,
+   17,
+   58
+  ],
+  [
+   3,
+   18,
+   57
+  ],
+  [
+   3,
+   19,
+   56
+  ],
+  [
+   3,
+   20,
+   52
+  ],
+  [
+   3,
+   21,
+   47
+  ],
+  [
+   3,
+   22,
+   41
+  ],
+  [
+   3,
+   23,
+   45
+  ],
+  [
+   3,
+   24,
+   42
+  ],
+  [
+   3,
+   25,
+   40
+  ],
+  [
+   3,
+   26,
+   48
+  ],
+  [
+   3,
+   27,
+   49
+  ],
+  [
+   3,
+   28,
+   46
+  ],
+  [
+   3,
+   29,
+   44
+  ],
+  [
+   3,
+   30,
+   43
+  ],
+  [
+   3,
+   31,
+   37
+  ],
+  [
+   3,
+   32,
+   30
+  ],
+  [
+   3,
+   33,
+   31
+  ],
+  [
+   3,
+   34,
+   38
+  ],
+  [
+   3,
+   35,
+   34
+  ],
+  [
+   3,
+   36,
+   32
+  ],
+  [
+   3,
+   37,
+   35
+  ],
+  [
+   3,
+   38,
+   39
+  ],
+  [
+   3,
+   39,
+   33
+  ],
+  [
+   3,
+   40,
+   36
+  ],
+  [
+   3,
+   41,
+   19
+  ],
+  [
+   3,
+   42,
+   14
+  ],
+  [
+   3,
+   43,
+   10
+  ],
+  [
+   3,
+   44,
+   18
+  ],
+  [
+   3,
+   45,
+   11
+  ],
+  [
+   3,
+   46,
+   12
+  ],
+  [
+   3,
+   47,
+   13
+  ],
+  [
+   3,
+   48,
+   16
+  ],
+  [
+   3,
+   49,
+   17
+  ],
+  [
+   3,
+   50,
+   15
+  ],
+  [
+   3,
+   51,
+   22
+  ],
+  [
+   3,
+   52,
+   27
+  ],
+  [
+   3,
+   53,
+   29
+  ],
+  [
+   3,
+   54,
+   21
+  ],
+  [
+   3,
+   55,
+   20
+  ],
+  [
+   3,
+   56,
+   28
+  ],
+  [
+   3,
+   57,
+   26
+  ],
+  [
+   3,
+   58,
+   23
+  ],
+  [
+   3,
+   59,
+   25
+  ],
+  [
+   3,
+   60,
+   24
+  ],
+  [
+   4,
+   1,
+   43
+  ],
+  [
+   4,
+   2,
+   40
+  ],
+  [
+   4,
+   3,
+   45
+  ],
+  [
+   4,
+   4,
+   48
+  ],
+  [
+   4,
+   5,
+   44
+  ],
+  [
+   4,
+   6,
+   49
+  ],
+  [
+   4,
+   7,
+   47
+  ],
+  [
+   4,
+   8,
+   46
+  ],
+  [
+   4,
+   9,
+   41
+  ],
+  [
+   4,
+   10,
+   42
+  ],
+  [
+   4,
+   11,
+   10
+  ],
+  [
+   4,
+   12,
+   18
+  ],
+  [
+   4,
+   13,
+   17
+  ],
+  [
+   4,
+   14,
+   19
+  ],
+  [
+   4,
+   15,
+   16
+  ],
+  [
+   4,
+   16,
+   11
+  ],
+  [
+   4,
+   17,
+   15
+  ],
+  [
+   4,
+   18,
+   12
+  ],
+  [
+   4,
+   19,
+   13
+  ],
+  [
+   4,
+   20,
+   14
+  ],
+  [
+   4,
+   21,
+   59
+  ],
+  [
+   4,
+   22,
+   54
+  ],
+  [
+   4,
+   23,
+   58
+  ],
+  [
+   4,
+   24,
+   51
+  ],
+  [
+   4,
+   25,
+   50
+  ],
+  [
+   4,
+   26,
+   53
+  ],
+  [
+   4,
+   27,
+   56
+  ],
+  [
+   4,
+   28,
+   55
+  ],
+  [
+   4,
+   29,
+   52
+  ],
+  [
+   4,
+   30,
+   57
+  ],
+  [
+   4,
+   31,
+   29
+  ],
+  [
+   4,
+   32,
+   24
+  ],
+  [
+   4,
+   33,
+   20
+  ],
+  [
+   4,
+   34,
+   23
+  ],
+  [
+   4,
+   35,
+   26
+  ],
+  [
+   4,
+   36,
+   28
+  ],
+  [
+   4,
+   37,
+   25
+  ],
+  [
+   4,
+   38,
+   22
+  ],
+  [
+   4,
+   39,
+   27
+  ],
+  [
+   4,
+   40,
+   21
+  ],
+  [
+   4,
+   41,
+   6
+  ],
+  [
+   4,
+   42,
+   8
+  ],
+  [
+   4,
+   43,
+   0
+  ],
+  [
+   4,
+   44,
+   2
+  ],
+  [
+   4,
+   45,
+   5
+  ],
+  [
+   4,
+   46,
+   7
+  ],
+  [
+   4,
+   47,
+   3
+  ],
+  [
+   4,
+   48,
+   4
+  ],
+  [
+   4,
+   49,
+   9
+  ],
+  [
+   4,
+   50,
+   1
+  ],
+  [
+   4,
+   51,
+   37
+  ],
+  [
+   4,
+   52,
+   39
+  ],
+  [
+   4,
+   53,
+   38
+  ],
+  [
+   4,
+   54,
+   32
+  ],
+  [
+   4,
+   55,
+   30
+  ],
+  [
+   4,
+   56,
+   31
+  ],
+  [
+   4,
+   57,
+   34
+  ],
+  [
+   4,
+   58,
+   33
+  ],
+  [
+   4,
+   59,
+   35
+  ],
+  [
+   4,
+   60,
+   36
+  ],
+  [
+   5,
+   1,
+   45
+  ],
+  [
+   5,
+   2,
+   43
+  ],
+  [
+   5,
+   3,
+   48
+  ],
+  [
+   5,
+   4,
+   40
+  ],
+  [
+   5,
+   5,
+   49
+  ],
+  [
+   5,
+   6,
+   47
+  ],
+  [
+   5,
+   7,
+   44
+  ],
+  [
+   5,
+   8,
+   46
+  ],
+  [
+   5,
+   9,
+   42
+  ],
+  [
+   5,
+   10,
+   41
+  ],
+  [
+   5,
+   11,
+   37
+  ],
+  [
+   5,
+   12,
+   34
+  ],
+  [
+   5,
+   13,
+   35
+  ],
+  [
+   5,
+   14,
+   32
+  ],
+  [
+   5,
+   15,
+   33
+  ],
+  [
+   5,
+   16,
+   38
+  ],
+  [
+   5,
+   17,
+   30
+  ],
+  [
+   5,
+   18,
+   39
+  ],
+  [
+   5,
+   19,
+   36
+  ],
+  [
+   5,
+   20,
+   31
+  ],
+  [
+   5,
+   21,
+   7
+  ],
+  [
+   5,
+   22,
+   0
+  ],
+  [
+   5,
+   23,
+   9
+  ],
+  [
+   5,
+   24,
+   1
+  ],
+  [
+   5,
+   25,
+   3
+  ],
+  [
+   5,
+   26,
+   5
+  ],
+  [
+   5,
+   27,
+   6
+  ],
+  [
+   5,
+   28,
+   2
+  ],
+  [
+   5,
+   29,
+   4
+  ],
+  [
+   5,
+   30,
+   8
+  ],
+  [
+   5,
+   31,
+   24
+  ],
+  [
+   5,
+   32,
+   23
+  ],
+  [
+   5,
+   33,
+   28
+  ],
+  [
+   5,
+   34,
+   21
+  ],
+  [
+   5,
+   35,
+   26
+  ],
+  [
+   5,
+   36,
+   25
+  ],
+  [
+   5,
+   37,
+   22
+  ],
+  [
+   5,
+   38,
+   29
+  ],
+  [
+   5,
+   39,
+   20
+  ],
+  [
+   5,
+   40,
+   27
+  ],
+  [
+   5,
+   41,
+   54
+  ],
+  [
+   5,
+   42,
+   53
+  ],
+  [
+   5,
+   43,
+   57
+  ],
+  [
+   5,
+   44,
+   58
+  ],
+  [
+   5,
+   45,
+   55
+  ],
+  [
+   5,
+   46,
+   59
+  ],
+  [
+   5,
+   47,
+   56
+  ],
+  [
+   5,
+   48,
+   52
+  ],
+  [
+   5,
+   49,
+   50
+  ],
+  [
+   5,
+   50,
+   51
+  ],
+  [
+   5,
+   51,
+   19
+  ],
+  [
+   5,
+   52,
+   15
+  ],
+  [
+   5,
+   53,
+   13
+  ],
+  [
+   5,
+   54,
+   17
+  ],
+  [
+   5,
+   55,
+   10
+  ],
+  [
+   5,
+   56,
+   14
+  ],
+  [
+   5,
+   57,
+   11
+  ],
+  [
+   5,
+   58,
+   12
+  ],
+  [
+   5,
+   59,
+   18
+  ],
+  [
+   5,
+   60,
+   16
+  ]
+ ],
+ "scpi": {
+  "freq": "SOUR:FREQ {hz}",
+  "level": "SOUR:POW {dbm}",
+  "rf": "OUTP {state}",
+  "lora_state": "SOUR:BB:LORA:STAT {state}",
+  "sf": "SOUR:BB:LORA:FCON:SFAC SF{sf}",
+  "bw": "SOUR:BB:LORA:BWID {bwcode}",
+  "cr": "SOUR:BB:LORA:FCON:CRAT CR{crx}",
+  "payload": "SOUR:BB:LORA:FCON:DLEN {n}",
+  "header": "SOUR:BB:LORA:FCON:HACT:STAT {state}",
+  "pcrc": "SOUR:BB:LORA:FCON:PCRC:STAT {state}",
+  "preamble": "SOUR:BB:LORA:FCON:UPL {n}",
+  "sync": "SOUR:BB:LORA:FCON:SMOD {mode}",
+  "seqlen": "SOUR:BB:LORA:SLEN {n}",
+  "iq": "SOUR:IQ:STAT {state}",
+  "trig_source": "SOUR:BB:LORA:TRIG:SOUR {src}",
+  "trig_seq": "SOUR:BB:LORA:TRIG:SEQ {seq}",
+  "awgn_state": "SOUR:AWGN:STAT {state}",
+  "awgn_mode": "SOUR:AWGN:MODE {mode}",
+  "awgn_bw": "SOUR:AWGN:BWID {hz}",
+  "awgn_cnr": "SOUR:AWGN:CNR {db}",
+  "awgn_ref": "SOUR:AWGN:POW:RMOD {ref}",
+  "awgn_pmode": ""
+ },
+ "thresholds": null,
+ "commissioning": {
+  "unit": "RFM95_A",
+  "started_utc": "2026-11-19T18:15:30.906+00:00",
+  "scpi_fingerprint": "ae415ae4308db2ef",
+  "passed": true,
+  "steps": [
+   {
+    "step": "generator identity",
+    "ok": true,
+    "detail": "Rohde&Schwarz,SMBV100B,1423.1003K02/105134,5.30.305.57"
+   },
+   {
+    "step": "receiver firmware",
+    "ok": true,
+    "detail": "CONFIG_RX_RAW_5.0 mac=585773088304"
+   },
+   {
+    "step": "SCPI freq",
+    "ok": true,
+    "detail": "SOUR:FREQ 868000000"
+   },
+   {
+    "step": "SCPI level",
+    "ok": true,
+    "detail": "SOUR:POW -60.0"
+   },
+   {
+    "step": "SCPI lora_state",
+    "ok": true,
+    "detail": "SOUR:BB:LORA:STAT 0"
+   },
+   {
+    "step": "SCPI sf",
+    "ok": true,
+    "detail": "SOUR:BB:LORA:FCON:SFAC SF9"
+   },
+   {
+    "step": "SCPI bw",
+    "ok": true,
+    "detail": "SOUR:BB:LORA:BWID BW250"
+   },
+   {
+    "step": "SCPI cr",
+    "ok": true,
+    "detail": "SOUR:BB:LORA:FCON:CRAT CR1"
+   },
+   {
+    "step": "SCPI payload",
+    "ok": true,
+    "detail": "SOUR:BB:LORA:FCON:DLEN 64"
+   },
+   {
+    "step": "SCPI header",
+    "ok": true,
+    "detail": "SOUR:BB:LORA:FCON:HACT:STAT 1"
+   },
+   {
+    "step": "SCPI pcrc",
+    "ok": true,
+    "detail": "SOUR:BB:LORA:FCON:PCRC:STAT 1"
+   },
+   {
+    "step": "SCPI preamble",
+    "ok": true,
+    "detail": "SOUR:BB:LORA:FCON:UPL 8"
+   },
+   {
+    "step": "SCPI seqlen",
+    "ok": true,
+    "detail": "SOUR:BB:LORA:SLEN 1"
+   },
+   {
+    "step": "SCPI iq",
+    "ok": true,
+    "detail": "SOUR:IQ:STAT 1"
+   },
+   {
+    "step": "SCPI trig_source",
+    "ok": true,
+    "detail": "SOUR:BB:LORA:TRIG:SOUR INT"
+   },
+   {
+    "step": "SCPI trig_seq",
+    "ok": true,
+    "detail": "SOUR:BB:LORA:TRIG:SEQ SING"
+   },
+   {
+    "step": "SCPI awgn_mode",
+    "ok": true,
+    "detail": "SOUR:AWGN:MODE ADD"
+   },
+   {
+    "step": "SCPI awgn_bw",
+    "ok": true,
+    "detail": "SOUR:AWGN:BWID 1000000"
+   },
+   {
+    "step": "SCPI awgn_cnr",
+    "ok": true,
+    "detail": "SOUR:AWGN:CNR -9.03"
+   },
+   {
+    "step": "SCPI awgn_ref",
+    "ok": true,
+    "detail": "SOUR:AWGN:POW:RMOD CARR"
+   },
+   {
+    "step": "SCPI awgn_pmode",
+    "ok": true,
+    "detail": "blank, skipped"
+   },
+   {
+    "step": "SCPI awgn_state",
+    "ok": true,
+    "detail": "SOUR:AWGN:STAT 0"
+   },
+   {
+    "step": "query SOUR:AWGN:POW:CARR?",
+    "ok": true,
+    "detail": "-60"
+   },
+   {
+    "step": "query SOUR:AWGN:POW:NOIS?",
+    "ok": true,
+    "detail": "-50.97"
+   },
+   {
+    "step": "query SOUR:AWGN:POW:NOIS:TOT?",
+    "ok": true,
+    "detail": "-50.97"
+   },
+   {
+    "step": "query SOUR:AWGN:BWID:NOIS?",
+    "ok": true,
+    "detail": "0"
+   },
+   {
+    "step": "query SOUR:AWGN:CNR?",
+    "ok": true,
+    "detail": "-9.03"
+   },
+   {
+    "step": "receiver register readback",
+    "ok": true,
+    "detail": "15 configurations"
+   },
+   {
+    "step": "sync mode PRIV",
+    "ok": true,
+    "detail": "3/3 decoded"
+   },
+   {
+    "step": "sync mode PUBL",
+    "ok": true,
+    "detail": "1/3 decoded"
+   },
+   {
+    "step": "sync mode selected",
+    "ok": true,
+    "detail": "PRIV"
+   },
+   {
+    "step": "generator LDRO at SF12 with all candidates off",
+    "ok": true,
+    "detail": "0"
+   },
+   {
+    "step": "LDRO candidate SOUR:BB:LORA:FCON:PRCM:STAT = 1",
+    "ok": true,
+    "detail": "generator frame decodes with receiver LDRO=1"
+   },
+   {
+    "step": "LDRO candidate SOUR:BB:LORA:FCON:CMOD:STAT = 1",
+    "ok": true,
+    "detail": "generator frame decodes with receiver LDRO=0"
+   },
+   {
+    "step": "LDRO candidate SOUR:BB:LORA:FCON:RBIT:STAT = 1",
+    "ok": true,
+    "detail": "generator frame decodes with receiver LDRO=None"
+   },
+   {
+    "step": "LDRO command identified",
+    "ok": true,
+    "detail": "SOUR:BB:LORA:FCON:PRCM:STAT"
+   },
+   {
+    "step": "strong frames at every configuration",
+    "ok": true,
+    "detail": "15 passed"
+   },
+   {
+    "step": "AWGN raises idle RSSI",
+    "ok": true,
+    "detail": "idle code 35.9 -> 71.7 with in-channel C/N -10 dB at -90.3 dBm"
+   }
+  ],
+  "idn": "Rohde&Schwarz,SMBV100B,1423.1003K02/105134,5.30.305.57",
+  "options": "SMBVB-B1H,SMBVB-B3,SMBVB-B32,SMBVB-B103,SMBVB-K0,SMBVB-K17,SMBVB-K19,SMBVB-K22,SMBVB-K23,SMBVB-K24,SMBVB-K27,SMBVB-K31,SMBVB-K40,SMBVB-K41,SMBVB-K42,SMBVB-K44,SMBVB-K46,SMBVB-K47,SMBVB-K50,SMBVB-K51,SMBVB-K54,SMBVB-K55,SMBVB-K60,SMBVB-K61,SMBVB-K62,SMBVB-K66,SMBVB-K80,SMBVB-K83,SMBVB-K84,SMBVB-K85,SMBVB-K86,SMBVB-K87,SMBVB-K89,SMBVB-K90,SMBVB-K94,SMBVB-K97,SMBVB-K98,SMBVB-K106,SMBVB-K107,SMBVB-K108,SMBVB-K109,SMBVB-K111,SMBVB-K112,SMBVB-K113,SMBVB-K114,SMBVB-K115,SMBVB-K117,SMBVB-K119,SMBVB-K122,SMBVB-K123,SMBVB-K129,SMBVB-K131,SMBVB-K132,SMBVB-K133,SMBVB-K134,SMBVB-K135,SMBVB-K137,SMBVB-K137,SMBVB-K137,SMBVB-K137,SMBVB-K137,SMBVB-K137,SMBVB-K137,SMBVB-K137,SMBVB-K142,SMBVB-K143,SMBVB-K144,SMBVB-K146,SMBVB-K147,SMBVB-K148,SMBVB-K149,SMBVB-K151,SMBVB-K152,SMBVB-K153,SMBVB-K170,SMBVB-K171,SMBVB-K178,SMBVB-K180,SMBVB-K240,SMBVB-K241,SMBVB-K242,SMBVB-K244,SMBVB-K246,SMBVB-K247,SMBVB-K250,SMBVB-K251,SMBVB-K252,SMBVB-K253,SMBVB-K254,SMBVB-K255,SMBVB-K260,SMBVB-K261,SMBVB-K262,SMBVB-K266,SMBVB-K283,SMBVB-K284,SMBVB-K285,SMBVB-K286,SMBVB-K287,SMBVB-K289,SMBVB-K294,SMBVB-K297,SMBVB-K298,SMBVB-K300,SMBVB-K301,SMBVB-K308,SMBVB-K350,SMBVB-K360,SMBVB-K361,SMBVB-K362,SMBVB-K363,SMBVB-K364,SMBVB-K407,SMBVB-K412,SMBVB-K413,SMBVB-K414,SMBVB-K415,SMBVB-K416,SMBVB-K417,SMBVB-K418,SMBVB-K419,SMBVB-K423,SMBVB-K431,SMBVB-K432,SMBVB-K440,SMBVB-K442,SMBVB-K443,SMBVB-K444,SMBVB-K446,SMBVB-K447,SMBVB-K448,SMBVB-K449,SMBVB-K469,SMBVB-K470,SMBVB-K471,SMBVB-K476,SMBVB-K478,SMBVB-K480,SMBVB-K483,SMBVB-K511,SMBVB-K512,SMBVB-K513,SMBVB-K520,SMBVB-K523,SMBVB-K524,SMBVB-K525,SMBVB-K540,SMBVB-K541,SMBVB-K544,SMBVB-K548,SMBVB-K704,SMBVB-K720,SMBVB-K811,SMBVB-K980,SMBVB-KB106",
+  "receiver": "READBACK fw=CONFIG_RX_RAW_5.0 mac=585773088304 sf=7 bw=125000 cr=4/5 ldro=0 freq=868000000 frf=14221312 ver=0x12 op=0x85 1D=0x72 1E=0x74 26=0x04 39=0x12 36=0x03",
+  "mac": "585773088304",
+  "sync_mode": "PRIV",
+  "ldro_cmd": "SOUR:BB:LORA:FCON:PRCM:STAT",
+  "ldro_other_off": [
+   "SOUR:BB:LORA:FCON:CMOD:STAT",
+   "SOUR:BB:LORA:FCON:RBIT:STAT"
+  ],
+  "ldro_default": {},
+  "not_producible": [],
+  "finished_utc": "2026-11-19T18:19:49.349+00:00"
+ },
+ "simulate": false,
+ "settings": {
+  "RUN": "SNR_CONST",
+  "SIMULATE": false,
+  "UNIT": "RFM95_A",
+  "VISA": "TCPIP0::192.168.146.119::inst0::INSTR",
+  "COM": "COM3",
+  "BAUD": 115200,
+  "OUT_ROOT": "results",
+  "RESUME_DIR": "C:\\Users\\SUCITU\\Desktop\\edw\\CONFIG_BENCH_V2\\CONFIG_BENCH_V2\\results\\SNR_CONST_RFM95_A_20261207_140250",
+  "BENCH_RECORD": "BENCH_RECORD.csv",
+  "PATH_LOSS_DB": 20.3,
+  "LIB_NAME": "arduino-LoRa",
+  "BLOCKS": 5,
+  "FRAMES": 20,
+  "SURVEY_FRAMES": 20,
+  "SENTINEL_FRAMES": 10,
+  "SENTINEL_LIMIT_DB": 1.0,
+  "PREFLIGHT_FRAMES": 3,
+  "PREFLIGHT_PAYLOAD": 32,
+  "STRONG_DBM": -90.3,
+  "FREQ_HZ": 868000000,
+  "E6_FREQS_HZ": [
+   868000000,
+   867500000
+  ],
+  "NOISE_SAMPLES": 200,
+  "AWGN_SYS_BW_HZ": 1000000,
+  "SETTLE_S": 1.0,
+  "ARM_DELAY_S": 0.12,
+  "WINDOW_MARGIN_S": 0.8,
+  "PACKET_GRACE_S": 0.15,
+  "MIN_GEN_DBM": -130.0,
+  "MAX_GEN_DBM": -20.0,
+  "P0_GEN_LEVEL_DBM": -30.0,
+  "RADIATED_PROBE_GEN_DBM": -40.0,
+  "SEED": 20261111,
+  "NOMINAL_SENS": {
+   "7": -123.0,
+   "8": -126.0,
+   "9": -129.0,
+   "10": -132.0,
+   "11": -134.5,
+   "12": -137.0
+  },
+  "SURVEY_STEPS_DB": [
+   6,
+   4,
+   2,
+   0,
+   -2,
+   -4,
+   -6,
+   -8
+  ],
+  "L4": [
+   -90.3,
+   -100.3,
+   -110.3,
+   -120.3
+  ],
+  "SCPI": {
+   "freq": "SOUR:FREQ {hz}",
+   "level": "SOUR:POW {dbm}",
+   "rf": "OUTP {state}",
+   "lora_state": "SOUR:BB:LORA:STAT {state}",
+   "sf": "SOUR:BB:LORA:FCON:SFAC SF{sf}",
+   "bw": "SOUR:BB:LORA:BWID {bwcode}",
+   "cr": "SOUR:BB:LORA:FCON:CRAT CR{crx}",
+   "payload": "SOUR:BB:LORA:FCON:DLEN {n}",
+   "header": "SOUR:BB:LORA:FCON:HACT:STAT {state}",
+   "pcrc": "SOUR:BB:LORA:FCON:PCRC:STAT {state}",
+   "preamble": "SOUR:BB:LORA:FCON:UPL {n}",
+   "sync": "SOUR:BB:LORA:FCON:SMOD {mode}",
+   "seqlen": "SOUR:BB:LORA:SLEN {n}",
+   "iq": "SOUR:IQ:STAT {state}",
+   "trig_source": "SOUR:BB:LORA:TRIG:SOUR {src}",
+   "trig_seq": "SOUR:BB:LORA:TRIG:SEQ {seq}",
+   "awgn_state": "SOUR:AWGN:STAT {state}",
+   "awgn_mode": "SOUR:AWGN:MODE {mode}",
+   "awgn_bw": "SOUR:AWGN:BWID {hz}",
+   "awgn_cnr": "SOUR:AWGN:CNR {db}",
+   "awgn_ref": "SOUR:AWGN:POW:RMOD {ref}",
+   "awgn_pmode": ""
+  },
+  "ARM": "SOUR:BB:LORA:TRIG:ARM:EXEC",
+  "TRIGGER": "SOUR:BB:LORA:TRIG:EXEC",
+  "OPTIONAL_KEYS": [
+   "awgn_ref",
+   "awgn_pmode",
+   "seqlen"
+  ],
+  "LDRO_CANDIDATES": [
+   "SOUR:BB:LORA:FCON:PRCM:STAT",
+   "SOUR:BB:LORA:FCON:CMOD:STAT",
+   "SOUR:BB:LORA:FCON:RBIT:STAT"
+  ],
+  "SYNC_CANDIDATES": [
+   "PRIV",
+   "PUBL"
+  ],
+  "AWGN_READBACK": [
+   "SOUR:AWGN:POW:CARR?",
+   "SOUR:AWGN:POW:NOIS?",
+   "SOUR:AWGN:POW:NOIS:TOT?",
+   "SOUR:AWGN:BWID:NOIS?",
+   "SOUR:AWGN:CNR?"
+  ],
+  "BWCODE": {
+   "62500": "BW62",
+   "125000": "BW125",
+   "250000": "BW250",
+   "500000": "BW500"
+  },
+  "BWREG": {
+   "62500": 6,
+   "125000": 7,
+   "250000": 8,
+   "500000": 9
+  },
+  "LIB_IDS": {
+   "arduino-LoRa": 1,
+   "RadioLib": 2,
+   "RadioHead": 3
+  },
+  "RUNS": [
+   "PLAN",
+   "COMMISSION",
+   "P0_GEN",
+   "SURVEY",
+   "P0",
+   "E2",
+   "E4",
+   "E1",
+   "E5",
+   "E3",
+   "E2_BOARD2",
+   "E2_RADIATED",
+   "E6",
+   "SNR_CONST",
+   "SNR_GRID",
+   "SNR_PAYLOAD",
+   "SNR_BW250",
+   "SNR_BW500",
+   "SNR_CR"
+  ],
+  "GRID_RUNS": [
+   "SURVEY",
+   "P0",
+   "E2",
+   "E4",
+   "E1",
+   "E5",
+   "E3",
+   "E2_BOARD2",
+   "E2_RADIATED",
+   "E6",
+   "SNR_CONST",
+   "SNR_GRID",
+   "SNR_PAYLOAD",
+   "SNR_BW250",
+   "SNR_BW500",
+   "SNR_CR"
+  ],
+  "E1_LEN": {
+   "7": [
+    10,
+    16,
+    20,
+    24,
+    32,
+    48,
+    64,
+    128,
+    192,
+    255
+   ],
+   "12": [
+    10,
+    16,
+    20,
+    24,
+    32,
+    48,
+    64,
+    128
+   ]
+  },
+  "E1_HELDOUT_SF": 9,
+  "E1_HELDOUT_LEN": [
+   10,
+   16,
+   20,
+   24,
+   32,
+   48,
+   64,
+   128
+  ],
+  "E3_LEVELS": {
+   "7": [
+    -90.3,
+    -105.3,
+    -112.3
+   ],
+   "10": [
+    -90.3,
+    -110.3,
+    -120.3
+   ]
+  },
+  "E4_CN": {
+   "7": [
+    null,
+    10,
+    0,
+    -5
+   ],
+   "8": [
+    null,
+    10,
+    0,
+    -5
+   ],
+   "9": [
+    null,
+    10,
+    0,
+    -5,
+    -10
+   ],
+   "10": [
+    null,
+    10,
+    0,
+    -5,
+    -10
+   ],
+   "11": [
+    null,
+    10,
+    0,
+    -5,
+    -10,
+    -15
+   ],
+   "12": [
+    null,
+    10,
+    0,
+    -5,
+    -10,
+    -15
+   ]
+  },
+  "P0_LEVELS": [
+   -60.3,
+   -70.3,
+   -80.3,
+   -90.3,
+   -100.3
+  ],
+  "P0_CN": [
+   15,
+   10,
+   5,
+   0,
+   -3,
+   -6
+  ],
+  "E6_LEVELS": [
+   -90.3,
+   -118.3,
+   -121.3
+  ],
+  "SNRC_NOISE_DBM": [
+   -95.0,
+   -105.0,
+   -110.0,
+   -114.0,
+   -118.0
+  ],
+  "SNRC_CN_DB": [
+   0,
+   -5
+  ],
+  "SNRC_SF": [
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "SNR_GRID_LEVELS": [
+   -105.0,
+   -110.0,
+   -115.0
+  ],
+  "SNR_PAYLOAD_LEN": [
+   10,
+   16,
+   32,
+   64
+  ],
+  "SNR_PAYLOAD_NOISE": [
+   -95.0,
+   -110.0,
+   -118.0
+  ],
+  "SENTINEL": {
+   "sf": 7,
+   "bw": 125000,
+   "payload": 16,
+   "rx_input_dbm": -90.3,
+   "cn_db": null,
+   "cr": 5,
+   "ldro": 0,
+   "freq_hz": 868000000,
+   "tag": "SENTINEL"
+  }
+ },
+ "controller_sha256": "52b7e0df9143ac02b7762ef1c1b2593abae6e09a0467a6f291ccff119180e4bf"
+}

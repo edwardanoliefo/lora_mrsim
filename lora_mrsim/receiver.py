@@ -88,8 +88,24 @@ class SX1276Receiver:
         out.update(exact)                     # values fitted at this SF take precedence
         return out
 
+    def idle_mean(self, N_ext, sf, bw_hz, temp_c=None):
+        """Mean idle-register reading (dBm) between packets.
+        With a profile that holds idle_floor and idle_offset (1.1.0), the idle register has its own floor,
+        which can lie below the packet-time floor (run SNR_CONST: -116.4 against about -110.5 dBm).
+        Without them, the 1.0.0 behaviour: packet-time floor plus IDLE_RSSI_OFFSET."""
+        c = self.cal(sf, bw_hz)
+        n_ext = np.asarray(-np.inf if N_ext is None else N_ext, float)
+        if "idle_floor" in c and "idle_offset" in c:
+            n_idle = c["idle_floor"]
+            if temp_c is not None:
+                n_idle = n_idle + self.v("NF_TEMP_COEF") * (np.asarray(temp_c, float) - self.v("T_REF"))
+            return db_sum(np.broadcast_to(n_idle, n_ext.shape), n_ext) + c["idle_offset"]
+        return db_sum(np.broadcast_to(self.noise_floor(sf, bw_hz, temp_c), n_ext.shape), n_ext) \
+            + self.v("IDLE_RSSI_OFFSET")
+
     def noise_floor(self, sf, bw_hz, temp_c=None):
-        """Effective receiver in-channel noise (dBm)."""
+        """Effective receiver in-channel noise during a packet (dBm): the floor that packet RSSI, packet SNR
+        and decoding see. The idle register between packets has its own floor (idle_mean)."""
         c = self.cal(sf, bw_hz)
         if "noise_floor" in c:
             n = c["noise_floor"]
@@ -222,7 +238,7 @@ class SX1276Receiver:
 
         # 7. AGC state and idle noise register
         G = self.agc_state(db_sum(P_in, n_eff))
-        idle_dbm = np.round(n_eff + self.v("IDLE_RSSI_OFFSET") + (u_shift if not drv.lna_boost else 0.0))
+        idle_dbm = np.round(self.idle_mean(N_ext, sf, bw_hz, temp_c) + (u_shift if not drv.lna_boost else 0.0))
 
         # registers only exist for completed packets
         has = D >= 2
