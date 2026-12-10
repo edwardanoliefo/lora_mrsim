@@ -1,6 +1,6 @@
 # lora_mrsim — mechanism-resolved LoRa receiver simulator (SX1276, SX1301, SX1302)
 
-**Version 1.3 — experimental preview.** The default receiver is unchanged. The new characterized RFM95 model is opt-in. A version-specific DOI will be assigned upon deposit.
+**Version 1.3.0rc1 — experimental preview.** The default receiver is unchanged. The new characterized RFM95 model is opt-in. A version-specific DOI will be assigned upon deposit.
 
 See [EXPERIMENTAL.md](EXPERIMENTAL.md) for usage and limitations.
 
@@ -216,10 +216,18 @@ two-ray theory by more than any mechanism in the model explains.
 
 See [CHANGELOG_v130.md](CHANGELOG_v130.md).
 
+## Receiver-specific experimental provenance
+
+- **SX1276/RFM95:** controlled Bucharest measurements by Dragoș Sucitu inform the receiver profiles and the opt-in v1.3 experimental model. The latter characterizes one receiver, not an entire chipset family.
+- **SX1301:** the Bonn gateway profile (`profiles/BONN_SX1301_relative_2021.json`) uses the H-BRS `rpp-gateway-verification` dataset (16 March 2021), attributed to Michael Rademacher and colleagues. It is a relative-scale fit at SF7, 125 kHz, using nominal attenuation of 5–55 dB. Absolute input-power calibration and reception thresholds are not established by this profile.
+- **SX1302:** the Dragino DLOS8N profiles use Dragoș Sucitu's Bucharest measurements of 20 November 2026 (SF12, 125 kHz). The reference-plane profile uses 20.57 dB measured path loss plus a 0.50 dB estimated pigtail loss; the earlier profile assumes 20.3 dB. These are gateway-specific fits, not universal calibrations.
+
+The Bonn dataset is acknowledged separately from the Bucharest measurements. Fitted profiles are not independent validation of the data used to estimate them. The original Bonn dataset citation and persistent identifier should be confirmed against its source record.
+
 ## Acknowledgements
 
 Bench measurements by Dragoș Sucitu (National University of Science and Technology Politehnica Bucharest) informed the
-receiver model. Ana-Maria Drăgulinescu facilitated access to the laboratory. Nikola Jovalekić shared the conducted
+SX1276/RFM95 and SX1302 receiver models. Ana-Maria Drăgulinescu facilitated access to the laboratory. Nikola Jovalekić shared the conducted
 bench records of the study by Jovalekić, Drndarević, Pietrosemoli, Darby and Zennaro (Sensors 18(9):2853, 2018,
 doi:10.3390/s18092853) and of his doctoral thesis; the `DATASHEET_164` and `LIBELIUM_SX1272` chains were identified
 from those records. Those records are not distributed with this package.

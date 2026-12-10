@@ -5,3 +5,5 @@
 - Adds explicit theoretical bandwidth transfer and an optional gateway reference-plane profile.
 - Adds regression tests. The experimental model does not consistently outperform the legacy model.
 - Raw measurements and internal analysis are excluded.
+
+- Clarifies receiver-specific experimental provenance, including the Bonn SX1301 relative-scale profile. Documentation only; numerical models unchanged.

@@ -1,5 +1,5 @@
 {
-  "title": "lora_mrsim, a metrology-aware SX1276 LoRa receiver simulator",
+  "title": "LoRa-MRSim: a metrology-aware LoRa receiver simulator (SX1276, SX1301, SX1302)",
   "upload_type": "software",
   "license": "MIT",
   "creators": [
@@ -15,10 +15,12 @@
     "RSSI",
     "SNR",
     "receiver metrology",
-    "simulation"
+    "simulation",
+    "SX1301",
+    "SX1302"
   ],
-  "description": "Simulates what an SX1276 LoRa receiver reports (RSSI, SNR, packet fate), not only the power at its antenna. Includes the reporting-chain provenance gate, a conformance check of datasets against theoretical calculation, bench and field calibration, a what-if module and PDF reports.",
-  "notes": "Bench measurements by Dragoș Sucitu informed the receiver model. Ana-Maria Drăgulinescu facilitated laboratory access. This software-only release excludes raw experimental records. The experimental model is opt-in and has not been independently validated across receivers.",
+  "description": "Simulates receiver-reported RSSI, SNR and packet outcomes, with SX1276 end-device and SX1301/SX1302 gateway reporting models. Includes reporting-chain provenance, theoretical conformance checks, calibration, what-if analysis and reports. The v1.3 experimental RFM95 model is opt-in.",
+  "notes": "Bench measurements by Dragoș Sucitu informed the receiver model. Ana-Maria Drăgulinescu facilitated laboratory access. This software-only release excludes raw experimental records. The experimental model is opt-in and has not been independently validated across receivers. The SX1301 relative-scale profile uses the H-BRS rpp-gateway-verification dataset (16 March 2021), attributed to Michael Rademacher and colleagues; absolute input power and reception thresholds are not established. SX1302 profiles use the Bucharest DLOS8N measurements. See README for limitations.",
   "contributors": [
     {
       "name": "Sucitu, Dragoș",
