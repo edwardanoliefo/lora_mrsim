@@ -1,6 +1,6 @@
 # lora_mrsim — mechanism-resolved LoRa receiver simulator (SX1276, SX1301, SX1302)
 
-**Version 1.3.0rc1 — experimental preview.** The default receiver is unchanged. The new characterized RFM95 model is opt-in. A version-specific DOI will be assigned upon deposit.
+**Version 1.3.0 — experimental preview.** The default receiver is unchanged. The new characterized RFM95 model is opt-in. A version-specific DOI will be assigned upon deposit.
 
 See [EXPERIMENTAL.md](EXPERIMENTAL.md) for usage and limitations.
 
