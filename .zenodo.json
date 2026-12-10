@@ -18,7 +18,7 @@
     "simulation"
   ],
   "description": "Simulates what an SX1276 LoRa receiver reports (RSSI, SNR, packet fate), not only the power at its antenna. Includes the reporting-chain provenance gate, a conformance check of datasets against theoretical calculation, bench and field calibration, a what-if module and PDF reports.",
-  "notes": "Bench measurements by Dragoș Sucitu (Politehnica Bucharest) informed the receiver model. Ana-Maria Drăgulinescu facilitated laboratory access. Bench records shared by Nikola Jovalekić, Ermanno Pietrosemoli and Marco Zennaro (ICTP) were used to identify the DATASHEET_164 and LIBELIUM_SX1272 reporting chains. Release 1.1.0 includes bench run SNR_CONST, measured by Dragoș Sucitu and distributed under CC BY 4.0 (see data/bench/README.md).",
+  "notes": "Bench measurements by Dragoș Sucitu informed the receiver model. Ana-Maria Drăgulinescu facilitated laboratory access. This software-only release excludes raw experimental records. The experimental model is opt-in and has not been independently validated across receivers.",
   "contributors": [
     {
       "name": "Sucitu, Dragoș",
@@ -32,5 +32,6 @@
       "type": "Other",
       "affiliation": "National University of Science and Technology Politehnica Bucharest"
     }
-  ]
+  ],
+  "version": "1.3.0rc1"
 }

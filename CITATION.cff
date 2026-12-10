@@ -1,8 +1,8 @@
-cff-version: 1.2.0
+cff-version: 1.2.2
 message: "If you use this software, please cite it as below."
 title: "lora_mrsim, a metrology-aware SX1276 LoRa receiver simulator"
-version: 1.1.0
-date-released: 2026-12-07
+version: 1.3.0rc1
+date-released: 2026-12-09
 license: MIT
 type: software
 authors:
@@ -22,5 +22,4 @@ abstract: >-
   antenna. Includes the reporting-chain provenance gate, a conformance check of datasets against
   theoretical calculation, bench and field calibration, a what-if module (temperature, coding rate,
   payload, energy per delivered packet) and PDF reports.
-doi: 10.5281/zenodo.24829685
 repository-code: "https://github.com/edwardanoliefo/lora_mrsim"
